@@ -1,0 +1,9 @@
+{
+  "appId": "com.noxtrain.app",
+  "appName": "NOX Train",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "android": {
+    "allowMixedContent": true
+  }
+}
